@@ -7,7 +7,6 @@ A Streamlit application that analyzes student comments, assigns Positive / Neutr
 - Upload a UTF-8 CSV or Excel (`.xlsx`) file containing a `Feedback` column.
 - Select a worksheet when an uploaded Excel workbook contains multiple sheets.
 - Automatically clean whitespace and ignore blank feedback rows.
-- Classify English comments using VADER sentiment analysis.
 - View positive, neutral, and negative feedback counts and percentages.
 - Filter results by course and sentiment (when a `Course` column is available).
 - Search comments and download analyzed results as CSV or Excel (`.xlsx`).
@@ -19,7 +18,6 @@ A Streamlit application that analyzes student comments, assigns Positive / Neutr
 - Streamlit
 - Pandas
 - openpyxl (Excel import/export)
-- VADER Sentiment
 - Plotly
 
 ## Project structure
