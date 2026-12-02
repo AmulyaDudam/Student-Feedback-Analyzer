@@ -103,6 +103,3 @@ These thresholds are standard VADER thresholds. The output is an estimate, not a
 - Deploy the app using Streamlit Community Cloud.
 
 Thank you
-
-This project is provided for learning and portfolio use. Add a license file if you want to specify reuse permissions.
-
